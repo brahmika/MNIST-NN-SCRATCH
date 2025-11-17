@@ -1,4 +1,4 @@
-# 🧠 MNIST From Scratch — Neural Network Implementation
+# Neural Network Implementation using MNIST From Scratch 
 
 This project implements a **neural network from scratch** (using only NumPy) to classify handwritten digits from the **MNIST dataset**.  
 The goal is to deeply understand how neural networks work internally—forward pass, backpropagation, loss computation, and training loops—without relying on high-level deep learning libraries.
