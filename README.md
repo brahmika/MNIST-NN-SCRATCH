@@ -1,50 +1,34 @@
-MNIST From Scratch — Deep Learning Model Implementation
+# 🧠 MNIST From Scratch — Neural Network Implementation
 
-This repository contains a from-scratch implementation of a neural network trained on the MNIST handwritten digits dataset, without relying on high-level deep-learning frameworks.
-It is designed for educational purposes—to help you understand how forward propagation, backpropagation, optimization, and training loops work under the hood.
+This project implements a **neural network from scratch** (using only NumPy) to classify handwritten digits from the **MNIST dataset**.  
+The goal is to deeply understand how neural networks work internally—forward pass, backpropagation, loss computation, and training loops—without relying on high-level deep learning libraries.
 
-🚀 Project Features
+---
 
-✔️ Fully manual implementation of:
+## 🚀 Features
 
-1. Linear layers
+- Implemented **completely from scratch** using NumPy  
+- Fully manual:
+  - Forward propagation  
+  - Backpropagation  
+  - Gradient descent optimization  
+  - Activation functions  
+  - Loss functions  
+- MNIST dataset preprocessing included  
 
-2. Activation functions (ReLU/Softmax)
 
-3. Backpropagation
+---
+### Architecture:
 
-4. Gradient descent optimization
+- **Input Layer:** 784 features (28×28 images flattened)  
+- **Hidden Layer:** 128 neurons + ReLU  
+- **Output Layer:** 10 neurons + Softmax  
 
-✔️ Trains on the MNIST dataset
+## 📊 Example Results
 
-✔️ Achieves 83% accuracy without PyTorch
+| Metric | Score |
+|--------|--------|
+| Training Accuracy | 84% |
+| Test Accuracy | 83% |
 
-✔️ Jupyter Notebook for step-by-step explanation
 
-<b>How the Model Works</b>
-1. Data Loading: MNIST dataset (28×28 grayscale images) is loaded and normalized between 0 and 1.
-
-2. Model Architecture
-   A simple feed-forward neural network such as:
-
-  Input Layer: 784 nodes
-  Hidden Layer: 128 nodes (ReLU)
-  Output Layer: 10 nodes (Softmax)
-
-3. Training Pipeline
-
-4. Forward propagation
-
-5. Loss calculation
-  Backpropagation to compute gradients
-  Weight updates using gradient descent
-
-<b>Technologies Used</b>
-
-Python
-
-NumPy — for tensor operations
-
-Matplotlib — for visualization
-
-Jupyter Notebook
