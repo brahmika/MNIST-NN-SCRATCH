@@ -5,7 +5,7 @@ The goal is to deeply understand how neural networks work internally—forward p
 
 ---
 
-## 🚀 Features
+## Features
 
 - Implemented **completely from scratch** using NumPy  
 - Fully manual:
@@ -24,7 +24,7 @@ The goal is to deeply understand how neural networks work internally—forward p
 - **Hidden Layer:** 128 neurons + ReLU  
 - **Output Layer:** 10 neurons + Softmax  
 
-## 📊 Example Results
+## Results
 
 | Metric | Score |
 |--------|--------|
